@@ -22,12 +22,12 @@ layout: null
 
     {% for ep in site.data.podcast %}
     <item>
-      <title>{{ ep.title }}</title>
+      <title>{{ ep.title | escape }}</title>
       <description><![CDATA[{{ ep.description }}]]></description>
       <enclosure
       url="{{ site.url }}{{ ep.audio }}"
       length="{{ ep.length }}"
-      type="audio/mpeg"/>
+      type="{% if ep.audio contains '.m4a' or ep.audio contains '.mp4' %}audio/mp4{% else %}audio/mpeg{% endif %}"/>
       <guid>{{ site.url }}{{ ep.audio }}</guid>
       <pubDate>{{ ep.pubdate | date_to_rfc822 }}</pubDate>
       <itunes:duration>{{ ep.duration }}</itunes:duration>

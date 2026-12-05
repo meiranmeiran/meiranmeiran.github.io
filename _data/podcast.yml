@@ -1,3 +1,89 @@
+- title: "Drinking Water Chlorination: Balancing Benefits and Risks"
+  image: "/assets/images/chlorination.jpg"
+  image_source_name: "Adbh266, Wikimedia Commons"
+  image_source_url: "https://commons.wikimedia.org/wiki/File:Chlorination_Plant_Model.jpg"
+  description: >
+    Chlorination revolutionized public health by protecting drinking water from disease-causing microorganisms. But what happens when chlorine reacts with other substances in water? In this episode, Edward explores the history of drinking water disinfection, the formation of disinfection byproducts, and the engineering strategies used to balance microbial safety with chemical exposure risks.
+  audio: "/assets/audio/Pencak.m4a"
+  length: "8322237"
+  duration: "05:26"
+  pubdate: "Sat, 05 Dec 2026 08:05:00 -0600"
+  authors: "Edward Pencak · CEE 437 · Fall 2026"
+
+- title: "From River to Faucet and Back Again: The Urban Water Cycle"
+  image: "/assets/images/urban_water_cycle.jpg"
+  image_source_name: "U.S. Geological Survey"
+  image_source_url: "https://www.usgs.gov/media/images/water-use-diagram"
+  description: >
+    Where does our tap water come from, and where does it go after we use it? In this episode, Jason and Haris follow a drop of water through drinking water treatment, distribution systems, household use, and wastewater treatment, exploring how engineering connects our everyday water use to the natural water cycle.
+  audio: "/assets/audio/Jason.mp3"
+  length: "11275829"
+  duration: "07:50"
+  pubdate: "Sat, 05 Dec 2026 08:07:00 -0600"
+  authors: "Jason Mann & Haris Indrapta · CEE 437 · Fall 2026"
+
+- title: "From Big to Small: A Look into Water Treatment at All Sizes"
+  image: "/assets/images/water_treatment_scale.jpg"
+  image_source_name: "Canmenwalker, Wikimedia Commons"
+  image_source_url: "https://commons.wikimedia.org/wiki/File:R.C._Harris_Water_Treatment_Plant_Aerial_view_2023.jpg"
+  description: >
+    From household water filters to large municipal treatment plants, water treatment takes place at many different scales. In this episode, Astrid and Olivia explore how activated carbon adsorption, filtration, water softening, and disinfection work, and how water demand, source water quality, and community size shape the design of treatment systems.
+  audio: "/assets/audio/Astrid.mp3"
+  length: "10527264"
+  duration: "07:18"
+  pubdate: "Sat, 05 Dec 2026 08:06:00 -0600"
+  authors: "Astrid Seyller & Olivia Steber · CEE 437 · Fall 2026"
+
+
+- title: "Why Lead Pipes Are Dangerous and Why We Still Have Them"
+  image: "/assets/images/lead_pipes.jpg"
+  image_source_name: "IntangibleArts, Wikimedia Commons"
+  image_source_url: "https://commons.wikimedia.org/wiki/File:DC_WASA_lead_water_main.jpg"
+  description: >
+    Why do lead pipes remain in drinking water distribution systems despite their well-known health risks? In this episode, Owen and Jack explain how lead enters drinking water through corrosion, why replacing aging infrastructure is challenging, and how corrosion control and service line replacement can reduce exposure, highlighting lessons from the Flint water crisis.
+  audio: "/assets/audio/Owen.mp3"
+  length: "11204358"
+  duration: "07:47"
+  pubdate: "Sat, 05 Dec 2026 08:04:00 -0600"
+  authors: "Owen Haas & Jack Law · CEE 437 · Fall 2026"
+
+- title: "Bottled vs. Tap: The Hidden Engineering Behind What We Drink"
+  image: "/assets/images/bottled_vs_tap.jpg"
+  image_source_name: "Natural Resources Defense Council"
+  image_source_url: "https://www.nrdc.org/stories/bottled-water-vs-tap-water"
+  description: >
+    Is bottled water really better than tap water? In this episode, Lucia and Trevor compare water quality, regulation, cost, and environmental impact, with particular attention to microplastics and nanoplastics. They explore how conventional and advanced water treatment technologies address contaminants and the engineering trade-offs behind the water we drink.
+  audio: "/assets/audio/Lucia.mp3"
+  length: "13737190"
+  duration: "09:32"
+  pubdate: "Sat, 05 Dec 2026 08:03:00 -0600"
+  authors: "Lucia Sun & Trevor Ton · CEE 437 · Fall 2026"
+
+- title: "What Is Greywater Recycling?"
+  image: "/assets/images/greywater.jpg"
+  image_source_name: "Australian Government, YourHome"
+  image_source_url: "https://www.yourhome.gov.au/water/wastewater-reuse"
+  description: >
+    What if the water from your shower or washing machine could be used again? In this episode, Shyaam and Ciara explain how greywater recycling systems collect, treat, and reuse household wastewater for non-drinking purposes, discussing the benefits of water conservation, the challenges of implementation, and the potential for more sustainable household water use.
+  audio: "/assets/audio/Shyaam.mp3"
+  length: "12774212"
+  duration: "08:52"
+  pubdate: "Sat, 05 Dec 2026 08:02:00 -0600"
+  authors: "Shyaam Lakshmanan & Ciara West · CEE 437 · Fall 2026"
+
+- title: "Algal Blooms: How Nutrient Pollution Affects Our Water"
+  image: "/assets/images/algae.jpg"
+  image_source_name: "Encyclopaedia Britannica"
+  image_source_url: "https://www.britannica.com/story/harmful-algal-blooms"
+  description: >
+    What causes lakes and rivers to turn green, and why should we care? In this episode, Jeyan and Aarush explore how excess nitrogen and phosphorus contribute to algal blooms, oxygen depletion, and harmful toxin production. Using examples from Illinois and the Gulf of Mexico, they discuss how agricultural practices, engineered solutions, and individual actions can help protect aquatic ecosystems.
+  audio: "/assets/audio/Jeyan.mp3"
+  length: "15876933"
+  duration: "11:01"
+  pubdate: "Sat, 05 Dec 2026 08:01:00 -0600"
+  authors: "Jeyan Cornelio & Aarush Sinha · CEE 437 · Fall 2026"
+
+
 - title: "Down the Drain and Through the Ages: A Brief History of Wastewater Treatment"
   image: "/assets/images/Faraday.jpg"
   image_source_name: "Wikipedia"

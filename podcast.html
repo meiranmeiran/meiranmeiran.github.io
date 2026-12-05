@@ -189,7 +189,7 @@ header:
       </p>
 
       <audio controls data-episode="{{ ep.title }}">
-        <source src="{{ ep.audio | relative_url }}" type="audio/mpeg">
+        <source src="{{ ep.audio | relative_url }}" type="{% if ep.audio contains '.m4a' or ep.audio contains '.mp4' %}audio/mp4{% else %}audio/mpeg{% endif %}">
       </audio>
     </div>
 
