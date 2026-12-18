@@ -15,6 +15,10 @@ layout: null
     <language>en-us</language>
 
     <itunes:author>UIUC CEE students and Ran Mei</itunes:author>
+    <itunes:owner>
+    <itunes:name>Ran Mei</itunes:name>
+    <itunes:email>ranmei2@illinois.edu</itunes:email>
+    </itunes:owner>
     <itunes:image href="https://meiranmeiran.github.io/assets/images/waterdrop.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
